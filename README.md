@@ -1,8 +1,9 @@
 ㅤㅤㅤㅤㅤㅤ ㅤ[atabook](https://slayorsave.atabook.org/)
 
-![7039](https://github.com/user-attachments/assets/b255721b-838e-42d7-95d3-7b79361d98f8)
+![7440](https://github.com/user-attachments/assets/5470da0b-a921-4a92-8c40-27d9ae3b75c8)
+
 
 ────────────୨ৎ────────────
 
 
-ㅤㅤㅤㅤ' i never thought i'd tell them , how scared i am of losing them . . . >_< ' ㅤㅤㅤㅤㅤㅤ[using you — mars argo](https://on.soundcloud.com/iz1n4yR7FHXpTY2YFF)
+ㅤㅤㅤㅤ' close... your eyes, you'll be here soon! ' - [my time - bo en](https://on.soundcloud.com/4mGPTao9brpdPRSKki)
